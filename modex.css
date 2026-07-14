@@ -17,15 +17,15 @@ section, span{
 .word{
     position: relative;
     display: inline-block;
-    padding: 10px;
+    padding: 15px;
     
 }
 .note{
     position: absolute;
-    top: -18px;
+    top: -14px;
     left: 0;
     color: rgb(236, 153, 153);
     font-weight: bold;
     font-size: 14px;
-    padding: 10px;
+    padding: 15px;
 }
