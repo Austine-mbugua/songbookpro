@@ -24,7 +24,7 @@ section, span{
     position: absolute;
     top: -14px;
     left: 0;
-    color: rgb(236, 153, 153);
+    color: blue(236, 153, 153);
     font-weight: bold;
     font-size: 14px;
     padding: 15px;
